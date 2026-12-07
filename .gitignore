@@ -1,0 +1,22 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+
+# source files, kept out of history for size
+*.pdf
+*.mp4
+*.mp3
+*.m4a
+*.wav
+
+# output of the retired TSV export
+*.tsv
+
+# snapshots written by the retired export-file sync; git history replaces these
+.sync_backups/
+
+# your own subjects stay private; only the sample subject is tracked
+subjects/*
+!subjects/example/
